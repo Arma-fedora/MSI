@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ноутбуки MSI — MSI Radar</title>
+  <link rel="icon" href="/static/logo.svg">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="/" aria-label="MSI Radar — каталог"><img src="/static/logo.svg" alt="" width="39" height="39">MSI<span>Radar</span></a>
+      <form class="search" role="search" action="/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+        <input type="search" aria-label="Поиск по модели или артикулу" placeholder="Поиск по модели или артикулу" autocomplete="off" name="q">
+      </form>
+      <span class="region"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Москва</span>
+      <span id="demo" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6m-5 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15h10"/></svg>Деморежим</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="notice"></div>
+    <div id="page" role="main"><p role="status">Загружаем предложения…</p></div>
+  </main>
+</body>
+</html>

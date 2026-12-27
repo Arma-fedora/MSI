@@ -1,0 +1,43 @@
+external_id,brand,model,sku,cpu,gpu,ram,ssd,screen,store,seller,region,price,special,delivery,checked_at,available,stock_confirmed,price_confirmed,url,currency
+0-0,MSI,Thin 15 B13UC,9S7-16R831-001,Intel Core i5-13420H,GeForce RTX 3050,16,512,15.6,Пиксель,,Москва,64990,,0,NOW,1,1,1,,RUB
+0-1,MSI,Thin 15 B13UC,9S7-16R831-001,Intel Core i5-13420H,GeForce RTX 3050,16,512,15.6,ТехноДом,Витрина,Москва,67090,64690,490,NOW,1,1,1,,RUB
+0-2,MSI,Thin 15 B13UC,9S7-16R831-001,Intel Core i5-13420H,GeForce RTX 3050,16,512,15.6,Ноутбук Плюс,,Москва,69190,,,NOW,1,1,1,,RUB
+1-0,MSI,Cyborg 15 A13VE,9S7-16R831-002,Intel Core i5-13420H,GeForce RTX 4050,16,512,15.6,Пиксель,,Москва,79990,,0,NOW,1,1,1,,RUB
+1-1,MSI,Cyborg 15 A13VE,9S7-16R831-002,Intel Core i5-13420H,GeForce RTX 4050,16,512,15.6,ТехноДом,Витрина,Москва,82090,79690,490,NOW,1,1,1,,RUB
+1-2,MSI,Cyborg 15 A13VE,9S7-16R831-002,Intel Core i5-13420H,GeForce RTX 4050,16,512,15.6,Ноутбук Плюс,,Москва,84190,,,NOW,1,1,1,,RUB
+1-3,MSI,Cyborg 15 A13VE,9S7-16R831-002,Intel Core i5-13420H,GeForce RTX 4050,16,512,15.6,Гигабайт,,Москва,86290,,350,NOW,1,0,1,,RUB
+2-0,MSI,Katana 15 B13VFK,9S7-16R831-003,Intel Core i7-13620H,GeForce RTX 4060,16,1024,15.6,Пиксель,,Москва,94990,,0,NOW,1,1,1,,RUB
+2-1,MSI,Katana 15 B13VFK,9S7-16R831-003,Intel Core i7-13620H,GeForce RTX 4060,16,1024,15.6,ТехноДом,Витрина,Москва,97090,94690,490,NOW,1,1,1,,RUB
+2-2,MSI,Katana 15 B13VFK,9S7-16R831-003,Intel Core i7-13620H,GeForce RTX 4060,16,1024,15.6,Ноутбук Плюс,,Москва,99190,,,NOW,1,1,1,,RUB
+2-3,MSI,Katana 15 B13VFK,9S7-16R831-003,Intel Core i7-13620H,GeForce RTX 4060,16,1024,15.6,Гигабайт,,Москва,101290,,350,NOW,1,1,1,,RUB
+2-4,MSI,Katana 15 B13VFK,9S7-16R831-003,Intel Core i7-13620H,GeForce RTX 4060,16,1024,15.6,Компьютерный мир,,Москва,103390,,0,2020-01-01T10:00:00+03:00,1,1,1,,RUB
+3-0,MSI,Sword 16 HX B14V,9S7-16R831-004,Intel Core i9-14900HX,GeForce RTX 4060,16,1024,16,Пиксель,,Москва,119990,,0,NOW,1,1,1,,RUB
+3-1,MSI,Sword 16 HX B14V,9S7-16R831-004,Intel Core i9-14900HX,GeForce RTX 4060,16,1024,16,ТехноДом,Витрина,Москва,122090,119690,490,NOW,1,1,1,,RUB
+3-2,MSI,Sword 16 HX B14V,9S7-16R831-004,Intel Core i9-14900HX,GeForce RTX 4060,16,1024,16,Ноутбук Плюс,,Москва,124190,,,NOW,1,1,1,,RUB
+4-0,MSI,Pulse 17 B13VGK,9S7-16R831-005,Intel Core i7-13620H,GeForce RTX 4070,16,1024,17.3,Пиксель,,Москва,134500,,0,NOW,1,1,1,,RUB
+4-1,MSI,Pulse 17 B13VGK,9S7-16R831-005,Intel Core i7-13620H,GeForce RTX 4070,16,1024,17.3,ТехноДом,Витрина,Москва,136600,134200,490,NOW,1,1,1,,RUB
+5-0,MSI,Stealth 16 AI Studio,9S7-16R831-006,Intel Core Ultra 7 155H,GeForce RTX 4070,32,1024,16,Пиксель,,Москва,178990,,0,NOW,1,1,1,,RUB
+5-1,MSI,Stealth 16 AI Studio,9S7-16R831-006,Intel Core Ultra 7 155H,GeForce RTX 4070,32,1024,16,ТехноДом,Витрина,Москва,181090,178690,490,NOW,1,1,1,,RUB
+5-2,MSI,Stealth 16 AI Studio,9S7-16R831-006,Intel Core Ultra 7 155H,GeForce RTX 4070,32,1024,16,Ноутбук Плюс,,Москва,183190,,,NOW,1,1,1,,RUB
+5-3,MSI,Stealth 16 AI Studio,9S7-16R831-006,Intel Core Ultra 7 155H,GeForce RTX 4070,32,1024,16,Гигабайт,,Москва,185290,,350,NOW,1,1,1,,RUB
+6-0,MSI,Modern 14 C13M,9S7-16R831-007,Intel Core i5-13420H,Intel Iris Xe,16,512,14,Пиксель,,Москва,55990,,0,NOW,1,1,1,,RUB
+6-1,MSI,Modern 14 C13M,9S7-16R831-007,Intel Core i5-13420H,Intel Iris Xe,16,512,14,ТехноДом,Витрина,Москва,58090,55690,490,NOW,1,1,1,,RUB
+6-2,MSI,Modern 14 C13M,9S7-16R831-007,Intel Core i5-13420H,Intel Iris Xe,16,512,14,Ноутбук Плюс,,Москва,60190,,,NOW,1,1,1,,RUB
+7-0,MSI,Bravo 15 C7VE,9S7-16R831-008,AMD Ryzen 7 7735HS,GeForce RTX 4050,16,512,15.6,Пиксель,,Москва,84900,,0,NOW,1,1,1,,RUB
+7-1,MSI,Bravo 15 C7VE,9S7-16R831-008,AMD Ryzen 7 7735HS,GeForce RTX 4050,16,512,15.6,ТехноДом,Витрина,Москва,87000,84600,490,NOW,1,1,1,,RUB
+7-2,MSI,Bravo 15 C7VE,9S7-16R831-008,AMD Ryzen 7 7735HS,GeForce RTX 4050,16,512,15.6,Ноутбук Плюс,,Москва,89100,,,NOW,1,1,1,,RUB
+7-3,MSI,Bravo 15 C7VE,9S7-16R831-008,AMD Ryzen 7 7735HS,GeForce RTX 4050,16,512,15.6,Гигабайт,,Москва,91200,,350,NOW,1,1,1,,RUB
+8-0,MSI,Crosshair 16 HX,9S7-16R831-009,Intel Core i9-14900HX,GeForce RTX 4070,32,1024,16,Пиксель,,Москва,149000,,0,NOW,1,1,1,,RUB
+8-1,MSI,Crosshair 16 HX,9S7-16R831-009,Intel Core i9-14900HX,GeForce RTX 4070,32,1024,16,ТехноДом,Витрина,Москва,151100,148700,490,NOW,1,1,1,,RUB
+8-2,MSI,Crosshair 16 HX,9S7-16R831-009,Intel Core i9-14900HX,GeForce RTX 4070,32,1024,16,Ноутбук Плюс,,Москва,153200,,,NOW,1,1,1,,RUB
+8-3,MSI,Crosshair 16 HX,9S7-16R831-009,Intel Core i9-14900HX,GeForce RTX 4070,32,1024,16,Гигабайт,,Москва,155300,,350,NOW,1,1,1,,RUB
+8-4,MSI,Crosshair 16 HX,9S7-16R831-009,Intel Core i9-14900HX,GeForce RTX 4070,32,1024,16,Компьютерный мир,,Москва,157400,,0,NOW,1,1,1,,RUB
+9-0,MSI,Vector 17 HX,9S7-16R831-010,Intel Core i9-14900HX,GeForce RTX 4080,32,1024,17,Пиксель,,Москва,195900,,0,NOW,1,1,1,,RUB
+9-1,MSI,Vector 17 HX,9S7-16R831-010,Intel Core i9-14900HX,GeForce RTX 4080,32,1024,17,ТехноДом,Витрина,Москва,198000,195600,490,NOW,1,1,1,,RUB
+9-2,MSI,Vector 17 HX,9S7-16R831-010,Intel Core i9-14900HX,GeForce RTX 4080,32,1024,17,Ноутбук Плюс,,Москва,200100,,,NOW,1,1,1,,RUB
+10-0,MSI,Raider GE78 HX,9S7-16R831-011,Intel Core i9-14900HX,GeForce RTX 4080,32,1024,17,Пиксель,,Москва,245990,,0,NOW,1,1,1,,RUB
+10-1,MSI,Raider GE78 HX,9S7-16R831-011,Intel Core i9-14900HX,GeForce RTX 4080,32,1024,17,ТехноДом,Витрина,Москва,248090,245690,490,NOW,1,1,1,,RUB
+11-0,MSI,Titan 18 HX,9S7-16R831-012,Intel Core i9-14900HX,GeForce RTX 4090,32,1024,18,Пиксель,,Москва,389990,,0,NOW,1,1,1,,RUB
+11-1,MSI,Titan 18 HX,9S7-16R831-012,Intel Core i9-14900HX,GeForce RTX 4090,32,1024,18,ТехноДом,Витрина,Москва,392090,389690,490,NOW,1,1,1,,RUB
+11-2,MSI,Titan 18 HX,9S7-16R831-012,Intel Core i9-14900HX,GeForce RTX 4090,32,1024,18,Ноутбук Плюс,,Москва,394190,,,NOW,1,1,1,,RUB
+11-3,MSI,Titan 18 HX,9S7-16R831-012,Intel Core i9-14900HX,GeForce RTX 4090,32,1024,18,Гигабайт,,Москва,396290,,350,NOW,1,1,1,,RUB

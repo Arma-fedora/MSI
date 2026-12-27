@@ -1,0 +1,17 @@
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${PORT:-8000}:8000"
+    environment:
+      DEMO: ${DEMO:-1}
+      STALE_HOURS: ${STALE_HOURS:-18}
+      IMPORT_INTERVAL_SECONDS: ${IMPORT_INTERVAL_SECONDS:-21600}
+      SCHEDULER: ${SCHEDULER:-1}
+      CSV_PATH: /input/offers.csv
+    volumes:
+      - db:/app/data
+      - ./input:/input:ro
+volumes:
+  db:

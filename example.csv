@@ -1,0 +1,2 @@
+external_id,brand,model,sku,cpu,gpu,ram,ssd,screen,store,seller,region,price,special,delivery,checked_at,available,stock_confirmed,price_confirmed,url,currency
+0-0,MSI,Thin 15 B13UC,9S7-16R831-001,Intel Core i5-13420H,GeForce RTX 3050,16,512,15.6,Пиксель,,Москва,64990,,0,2020-01-01T10:00:00+03:00,1,1,1,https://example.invalid/demo,RUB
